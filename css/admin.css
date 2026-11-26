@@ -1,0 +1,87 @@
+:root { --hijau: #109d59; --gelap: #333; --abu: #777; --garis: #e3e3e3; --merah: #d73e2a; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.5 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--gelap); background: #f3f3f3; }
+button, input, select, textarea { font: inherit; color: inherit; }
+.btn { border: 1px solid var(--garis); background: #fff; border-radius: 5px; padding: 6px 12px; cursor: pointer; }
+.btn:hover { background: #f6f6f6; }
+.btn.utama { background: var(--hijau); border-color: var(--hijau); color: #fff; }
+.btn.utama:hover { background: #0d8049; }
+.btn.bahaya { color: var(--merah); }
+.btn.kecil { padding: 2px 8px; }
+.btn:disabled { opacity: .5; cursor: default; }
+a { color: var(--hijau); }
+
+/* login */
+.login { max-width: 460px; margin: 6vh auto; background: #fff; padding: 28px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+.login h1 { font-size: 20px; margin: 0 0 4px; }
+.login p.ket { color: var(--abu); margin: 0 0 18px; }
+.galat { background: #fdecea; color: #a22f1e; padding: 8px 12px; border-radius: 5px; margin: 12px 0; }
+.bantuan { font-size: 13px; color: var(--abu); margin-top: 16px; }
+.bantuan ol { padding-left: 20px; margin: 6px 0; }
+.bantuan summary { cursor: pointer; color: var(--gelap); }
+
+/* form */
+label.f { display: block; margin-bottom: 12px; }
+label.f > span { display: block; font-size: 12px; color: var(--abu); margin-bottom: 3px; }
+label.f input, label.f textarea, label.f select { width: 100%; padding: 7px 9px; border: 1px solid #ccc; border-radius: 5px; background: #fff; }
+label.f input:focus, label.f textarea:focus, label.f select:focus { outline: 2px solid rgba(16,157,89,.35); border-color: var(--hijau); }
+.baris { display: flex; gap: 12px; flex-wrap: wrap; }
+.baris > * { flex: 1 1 200px; }
+.baris > .sempit { flex: 0 0 110px; }
+.cek { display: flex; gap: 8px; align-items: center; margin: 4px 0 14px; font-size: 13px; }
+
+/* kerangka dasbor */
+.bar { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--garis); padding: 10px 16px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.bar .judul { font-weight: 600; margin-right: auto; }
+.bar .pengguna { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--abu); }
+.bar .pengguna img { width: 24px; height: 24px; border-radius: 50%; }
+.status { font-size: 12px; color: var(--abu); }
+.status.kotor { color: #b26a00; font-weight: 600; }
+.tab { display: flex; gap: 4px; padding: 8px 16px 0; background: #fff; border-bottom: 1px solid var(--garis); overflow-x: auto; }
+.tab button { border: 0; background: none; padding: 8px 14px; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; }
+.tab button.aktif { border-color: var(--hijau); color: var(--hijau); font-weight: 600; }
+.isi { max-width: 860px; margin: 18px auto 80px; padding: 0 14px; }
+.isi h2 { font-size: 17px; margin: 0 0 14px; }
+
+/* kartu daftar */
+.kartu { background: #fff; border: 1px solid var(--garis); border-radius: 6px; margin-bottom: 10px; }
+.kartu > summary, .kartu > .kepala { padding: 10px 12px; display: flex; gap: 8px; align-items: center; cursor: pointer; list-style: none; }
+.kartu > summary::-webkit-details-marker { display: none; }
+.kartu .nama { flex: 1; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kartu .badan { padding: 4px 14px 10px; border-top: 1px solid var(--garis); padding-top: 14px; }
+.kartu.dalam { background: #fafafa; }
+.kosong { color: var(--abu); padding: 14px; text-align: center; border: 1px dashed #ccc; border-radius: 6px; margin-bottom: 10px; }
+
+/* gambar & ikon */
+.gbr { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+.gbr img { width: 64px; height: 64px; object-fit: cover; border: 1px solid var(--garis); border-radius: 4px; background: #eee; }
+.gbr .f { flex: 1; margin: 0; }
+.ikonbtn { font-size: 22px; width: 42px; height: 38px; }
+.skor { display: flex; align-items: center; gap: 10px; }
+.skor input[type=range] { flex: 1; }
+
+/* modal */
+.latar { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 50; display: flex; align-items: center; justify-content: center; padding: 14px; }
+.modal { background: #fff; border-radius: 8px; width: 100%; max-width: 720px; max-height: 88vh; display: flex; flex-direction: column; }
+.modal header { padding: 12px 16px; border-bottom: 1px solid var(--garis); display: flex; align-items: center; justify-content: space-between; font-weight: 600; }
+.modal .badan { padding: 14px; overflow: auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; }
+.grid button { border: 1px solid var(--garis); background: #fff; border-radius: 5px; padding: 4px; cursor: pointer; font-size: 11px; word-break: break-all; }
+.grid button:hover { border-color: var(--hijau); }
+.grid img { width: 100%; height: 80px; object-fit: cover; display: block; margin-bottom: 3px; }
+.grid.ikon { grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); }
+.grid.ikon button { font-size: 24px; height: 46px; }
+
+#toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: #333; color: #fff; padding: 10px 16px; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .25s; max-width: 90vw; z-index: 99; }
+#toast.tampil { opacity: 1; }
+#toast.galat { background: var(--merah); }
+a.btn { text-decoration: none; color: inherit; display: inline-block; } a.btn.utama { color: #fff; }
+
+.baris-alat { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 0; }
+.grid.media { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.mk { background: #fff; border: 1px solid var(--garis); border-radius: 6px; padding: 6px; position: relative; font-size: 12px; }
+.mk img { width: 100%; height: 100px; object-fit: cover; display: block; border-radius: 4px; background: #eee; }
+.mk .pilih { position: absolute; top: 10px; left: 10px; background: rgba(255,255,255,.9); border-radius: 4px; padding: 2px 4px; line-height: 1; }
+.mk .mn { margin-top: 5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mk .ms { color: var(--abu); } .mk .ms.bebas { color: #b26a00; }
+.mk .mt { display: flex; gap: 4px; margin-top: 6px; }

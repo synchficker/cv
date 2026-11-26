@@ -1,0 +1,485 @@
+{
+  "pengaturan": {
+    "judulSitus": "Resume Saya",
+    "deskripsiSitus": "Resume online saya: cerita, proyek, pengalaman, dan keahlian.",
+    "kataKunci": "resume, CV, pelamar kerja, portofolio, developer",
+    "footer": "Dibuat dengan template resume open source dari LDuo"
+  },
+  "profil": {
+    "nama": "Nama Anda",
+    "sapaan": "Halo, nama saya",
+    "headline": "Keahlian utama / bidang pekerjaan",
+    "lokasi": "Saat ini berdomisili di Jakarta",
+    "labelAvatar": "Pria",
+    "avatar": "images/avatar.png",
+    "kartun": "images/cartoon.png",
+    "kreditKartun": "Kartun yang mirip dengan saya (Desain oleh Jameskelly)",
+    "email": "xxxx@gmail.com",
+    "telepon": "081200000000",
+    "kontakLain": "@akun_media_sosial",
+    "qrKontak": "",
+    "sosial": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/username"
+      }
+    ]
+  },
+  "cerita": [
+    {
+      "tahun": "2008",
+      "teks": "Lahir di Jakarta, lalu lulus kuliah dengan susah payah...",
+      "pengalamanId": ""
+    },
+    {
+      "tahun": "2009",
+      "teks": "Mendapat pekerjaan pertama. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p5"
+    },
+    {
+      "tahun": "2010",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p4"
+    },
+    {
+      "tahun": "2011",
+      "teks": "Sudah cukup lama belajar, jadi tahun ini saya beristirahat setahun.",
+      "pengalamanId": ""
+    },
+    {
+      "tahun": "2012",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p3"
+    },
+    {
+      "tahun": "2013",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p2"
+    },
+    {
+      "tahun": "2014",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p1"
+    },
+    {
+      "tahun": "",
+      "teks": "Teks di atas hanya contoh. Setiap cerita bisa ditautkan ke satu titik pada linimasa di sebelah kanan.",
+      "pengalamanId": ""
+    }
+  ],
+  "pengalaman": [
+    {
+      "id": "p1",
+      "perusahaan": "Perusahaan Satu",
+      "posisi": "Nama jabatan",
+      "periode": "2010.1 - 2011.1"
+    },
+    {
+      "id": "p2",
+      "perusahaan": "Perusahaan Dua",
+      "posisi": "Nama jabatan",
+      "periode": "2011.1 - 2012.1"
+    },
+    {
+      "id": "p3",
+      "perusahaan": "Perusahaan Tiga",
+      "posisi": "Nama jabatan",
+      "periode": "2012.1 - 2013.1"
+    },
+    {
+      "id": "p4",
+      "perusahaan": "Perusahaan Empat",
+      "posisi": "Nama jabatan",
+      "periode": "2014.1 - 2015.1"
+    },
+    {
+      "id": "p5",
+      "perusahaan": "Perusahaan Lima",
+      "posisi": "Nama jabatan",
+      "periode": "2015.1 - 2016.1"
+    }
+  ],
+  "keahlian": [
+    {
+      "id": "k1",
+      "kelompok": "Web",
+      "ikon": "e00d",
+      "item": [
+        {
+          "nama": "HTML5 & CSS3",
+          "nilai": 77
+        },
+        {
+          "nama": "JavaScript & jQuery",
+          "nilai": 38
+        },
+        {
+          "nama": "Bootstrap & Foundation",
+          "nilai": 77
+        },
+        {
+          "nama": "Less",
+          "nilai": 54
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "kelompok": "Ponsel & Tablet",
+      "ikon": "e00b",
+      "item": [
+        {
+          "nama": "PhoneGap",
+          "nilai": 69
+        },
+        {
+          "nama": "Jqmobi (App Framework)",
+          "nilai": 46
+        },
+        {
+          "nama": "Ionic (App Framework)",
+          "nilai": 31
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "kelompok": "Perangkat Desain",
+      "ikon": "e007",
+      "item": [
+        {
+          "nama": "Adobe Fireworks",
+          "nilai": 85
+        },
+        {
+          "nama": "Adobe Photoshop",
+          "nilai": 62
+        },
+        {
+          "nama": "Adobe Illustrator",
+          "nilai": 38
+        }
+      ]
+    }
+  ],
+  "proyek": [
+    {
+      "id": "pr1",
+      "judul": "Kolaborasi Tim",
+      "jenis": "proyek perusahaan",
+      "ringkasan": "Alat kolaborasi tugas tim secara online",
+      "ikon": "e0e6",
+      "namaTampil": "Love Work",
+      "tautan": "",
+      "latar": "images/product_1_bg.jpg",
+      "logo": "images/product_1_logo.png",
+      "teksLogo": "",
+      "waktu": "Desember 2013 - April 2014",
+      "blok": [
+        {
+          "tipe": "paragraf",
+          "teks": "Love Work (nama sementara, belum final) adalah alat tugas kolaboratif untuk perusahaan internet. Karena proyek ini belum diluncurkan secara resmi, saya hanya menjelaskan beberapa gagasan desain awalnya."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_lw_login.jpg",
+          "keterangan": "Halaman masuk"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_lw_loginui.jpg",
+          "keterangan": "Antarmuka halaman masuk"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "Halaman masuk menampilkan kabar terbaru anggota tim, sehingga anggota dapat melihat informasi internal yang terbuka tanpa perlu masuk. Saat kata sandi diketik (dan akun tidak kosong), tombol masuk menyala. Jika kata sandi salah, tombol pemulihan kata sandi akan muncul."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_lw_timeline.jpg",
+          "keterangan": "Linimasa beranda"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "Latar area profil di sisi kiri sama dengan halaman masuk dan ikut berubah secara acak setiap kali halaman masuk berganti. Area ini bisa dilipat. Notifikasi, pengaturan pribadi, dan jadwal dibuat menyerupai pusat notifikasi iOS."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_lw_timelineui.jpg",
+          "keterangan": "Linimasa & sebagian antarmuka"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "Gambar di atas hanyalah sebagian antarmuka fitur. Proyek ini mencakup banyak halaman. Mulai dari curah gagasan awal, prototipe, desain akhir, hingga membantu tim front-end mengembangkannya, semuanya memakan waktu sekitar 5 bulan."
+        }
+      ]
+    },
+    {
+      "id": "pr2",
+      "judul": "Hashiji",
+      "jenis": "proyek pribadi",
+      "ringkasan": "Platform panduan belanja pakaian pilihan",
+      "ikon": "e013",
+      "namaTampil": "Hashiji",
+      "tautan": "http://www.hashiji.com",
+      "latar": "images/product_2_bg.jpg",
+      "logo": "images/product_2_logo.png",
+      "teksLogo": "",
+      "waktu": "Januari 2014 - Februari 2014 (waktu luang)",
+      "blok": [
+        {
+          "tipe": "paragraf",
+          "teks": "Gagasan Hashiji muncul pada April 2012 sebagai situs panduan belanja pakaian. Berbeda dari situs lain, konten tidak dibagikan oleh pengguna, melainkan dipilih sendiri lalu dibagikan. Tentu saja, karena waktu terbatas, tidak semua pilihan yang terbaik. Situs ini telah tiga kali dirombak (saya kurang pandai mengelola situs, jadi terasa kurang berguna...), tetapi setiap kali saya menikmati prosesnya, dari desain, kode, hingga hasil akhir. Sungguh memuaskan."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_index.jpg",
+          "keterangan": "Beranda (10:00 - 11:00)"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_nav.jpg",
+          "keterangan": "Bilah samping"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_list.jpg",
+          "keterangan": "Kategori"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_goods.jpg",
+          "keterangan": "Detail pakaian"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_time.jpg",
+          "keterangan": "Tema berdasarkan waktu"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "Latar situs, tombol, dan elemen lain berubah warna mengikuti waktu saat ini, sehingga pengguna lebih merasakan waktu. Kunjungan di waktu berbeda juga memberi kesan yang segar."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_responsive.jpg",
+          "keterangan": "Tata letak responsif"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_menu.jpg",
+          "keterangan": "Bagian atas berubah mengikuti posisi gulir"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_01.gif",
+          "keterangan": "Animasi bilah samping"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_02.gif",
+          "keterangan": "Gambar pakaian"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_hsj_03.gif",
+          "keterangan": "Foto panorama (fitur ini sementara dibatalkan)"
+        }
+      ]
+    },
+    {
+      "id": "pr3",
+      "judul": "Yoniw",
+      "jenis": "proyek perusahaan",
+      "ringkasan": "Platform pekerjaan paruh waktu untuk mahasiswa",
+      "ikon": "e108",
+      "namaTampil": "Yoniw",
+      "tautan": "http://www.yoniw.net",
+      "latar": "images/product_3_bg.jpg",
+      "logo": "images/product_3_logo.png",
+      "teksLogo": "",
+      "waktu": "April 2013 - Oktober 2013",
+      "blok": [
+        {
+          "tipe": "paragraf",
+          "teks": "Yoniw adalah komunitas kampus untuk mahasiswa. Fokus utamanya membantu mahasiswa mencari kerja paruh waktu, sekaligus menyediakan kegiatan dan promo bagi mahasiswa."
+        },
+        {
+          "tipe": "kutipan",
+          "teks": "Saya bergabung dengan Yoniw pada April 2013. Ini adalah perusahaan rintisan yang penuh semangat. Dari gagasan, pelaksanaan, sampai peluncuran, kami membutuhkan 5 bulan. Karena dari desain sampai selesai hanya dikerjakan 2 orang, waktunya sedikit lebih panjang. Saya bertanggung jawab atas desain dan front-end, sedangkan rekan saya mengurus seluruh back-end dan basis data. Pada akhir September kami berangkat ke Beijing untuk belajar dari pengalaman perusahaan rintisan dan mencari mitra investasi. Meski akhirnya pendanaan tidak berhasil, kami tetap belajar banyak."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_ynw_index.jpg",
+          "keterangan": "Halaman masuk"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_ynw_home.jpg",
+          "keterangan": "Beranda pengguna"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_ynw_parttime.jpg",
+          "keterangan": "Lowongan paruh waktu"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_ynw_circle.jpg",
+          "keterangan": "Lingkaran (komunitas)"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "Seluruh situs menggunakan tata letak responsif."
+        }
+      ]
+    },
+    {
+      "id": "pr4",
+      "judul": "Yunbian Microblog 2.0",
+      "jenis": "proyek tim",
+      "ringkasan": "Microblog open source versi 2.0",
+      "ikon": "e021",
+      "namaTampil": "Yunbian Microblog 2.0",
+      "tautan": "http://t.anythink.com.cn/",
+      "latar": "images/product_4_bg.jpg",
+      "logo": "images/product_4_logo.png",
+      "teksLogo": "",
+      "waktu": "Maret 2012 - Juli 2012",
+      "blok": [
+        {
+          "tipe": "paragraf",
+          "teks": "Pada Maret 2012, karena karya saya sebelumnya dibangun di atas Yunbian 1.0, saya menghubungi pembuat 1.0 untuk mengembangkan versi 2.0 bersama. Kemudian beberapa teman lain bergabung. Dengan memanfaatkan waktu luang, kami menyelesaikan program Yunbian 2.0 dalam 4 bulan. Melihat banyak pengelola situs mencobanya terasa sangat membanggakan, meskipun masih ada beberapa bug..."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_yb_index.jpg",
+          "keterangan": "Memulai instalasi"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_yb_install.jpg",
+          "keterangan": "Konfigurasi instalasi"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_yb_home.jpg",
+          "keterangan": "Beranda"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_yb_theme1.jpg",
+          "keterangan": "Tema buatan saya 1"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_yb_theme2.jpg",
+          "keterangan": "Tema buatan saya 2"
+        }
+      ]
+    },
+    {
+      "id": "pr5",
+      "judul": "Faxieba",
+      "jenis": "proyek pribadi",
+      "ringkasan": "Komunitas curhat, dijual pada 2012",
+      "ikon": "e0eb",
+      "namaTampil": "Faxieba",
+      "tautan": "http://www.faxieba.net",
+      "latar": "images/product_5_bg.jpg",
+      "logo": "images/product_5_logo.png",
+      "teksLogo": "",
+      "waktu": "November 2011 - Februari 2012",
+      "blok": [
+        {
+          "tipe": "paragraf",
+          "teks": "Faxieba dikembangkan di atas Yunbian 1.0, dan dari situlah muncul gagasan untuk bekerja sama dengan Yunbian."
+        },
+        {
+          "tipe": "kutipan",
+          "teks": "Akhir November 2011 saya mulai mengerjakannya dan butuh lebih dari 3 bulan untuk membangun Faxieba. Tidak lama setelah beroperasi, situs ini dijual. Jika dilihat sekarang, pengelolaannya waktu itu terbilang cukup baik..."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_fxb_banner.jpg",
+          "keterangan": "Gambar promosi"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_fxb_index.jpg",
+          "keterangan": "Beranda"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_fxb_post.jpg",
+          "keterangan": "Fitur “melempar catatan”"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_fxb_game.jpg",
+          "keterangan": "Pusat permainan"
+        }
+      ]
+    },
+    {
+      "id": "pr6",
+      "judul": "Karya Lainnya",
+      "jenis": "lain-lain",
+      "ringkasan": "Proyek sampingan dan eksperimen",
+      "ikon": "e0e8",
+      "namaTampil": "Karya Lainnya",
+      "tautan": "",
+      "latar": "images/product_6_bg.jpg",
+      "logo": "",
+      "teksLogo": "Lainnya",
+      "waktu": "",
+      "blok": [
+        {
+          "tipe": "paragraf",
+          "teks": "Pada Agustus 2012 saya berencana membuat toko online produk ibu dan bayi, tetapi tidak sampai selesai... dan hanya meninggalkan hasil berikut."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_other_01.jpg",
+          "keterangan": "Baby Time"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "November 2013, di Maiyuan, saya membuat versi web mobile untuk Soufeel (http://m.soufeel.com)."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_other_02.jpg",
+          "keterangan": "Soufeel versi mobile"
+        },
+        {
+          "tipe": "paragraf",
+          "teks": "Maret 2014, saya mulai mengenal PhoneGap dan mencoba membuat gim mirip Flappy Bird berbasis jQuery, berjudul “Pig's Dream”. Karena efek jQuery di iOS kurang memuaskan (apalagi di Android), saya mengoptimalkannya dengan mengganti animate menjadi transform sehingga animasi lebih mulus. Namun karena masalah pergerakan babi dan suara, gim ini tersendat di perangkat iOS 4, sehingga tidak dirilis (kemungkinan besar juga akan ditolak jika diajukan ke App Store)."
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_other_03.png",
+          "keterangan": "Pig's Dream"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_other_04.png",
+          "keterangan": "Pig's Dream"
+        },
+        {
+          "tipe": "gambar",
+          "src": "images/pic_other_05.png",
+          "keterangan": "Pig's Dream"
+        }
+      ]
+    }
+  ],
+  "pendidikan": [
+    {
+      "id": "e1",
+      "institusi": "Nama Universitas",
+      "jurusan": "Program studi / jurusan",
+      "periode": "2004 - 2008"
+    }
+  ]
+}

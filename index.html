@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,minimal-ui" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'" />
+    <meta name="keywords" content="resume, CV, pelamar kerja, portofolio" />
+    <meta name="description" content="Resume online saya" />
+
+    <link rel="icon" href="images/favicon.png" type="image/x-icon" />
+    <link rel="apple-touch-icon-precomposed" href="images/apple-touch-icon-precomposed.png">
+
+    <link href="css/pace-theme-flash.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    <link href="css/font.css" rel="stylesheet" type="text/css">
+    <link href="css/tambahan.css" rel="stylesheet">
+
+    <title>Resume Saya</title>
+</head>
+<body>
+
+    <!-- Kontrol suara (opsional, aktif setelah ikon diklik) -->
+    <div class="sound_area">
+        <div class="sa_start circle" title="Klik untuk mengaktifkan perintah suara"><i aria-hidden="true" data-icon="&#xe01b;"></i></div>
+        <div class="sa_info r5">
+            <ul>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Klik ikon ini untuk mengaktifkan suara</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Gunakan browser Chrome</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Izinkan penggunaan mikrofon</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Ucapkan "Halo" untuk membuka asisten suara</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Ucapkan "Tutup" untuk menutup jendela</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Ucapkan "Kontak" untuk menampilkan kontak</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Ucapkan "Karya" untuk menampilkan proyek</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Ucapkan "Cetak" untuk mencetak resume</li>
+                <li><i aria-hidden="true" data-icon="&#x4e;"></i>Ucapkan "Sampai jumpa" untuk berpamitan</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="sound_help r5 sd">
+        <a href="#" class="close_help" aria-hidden="true" data-icon="&#x4d;"></a>
+        <h3><i aria-hidden="true" data-icon="&#xe01b;"></i>Halo, saya asisten suara. Mohon maaf jika saya kurang tanggap...</h3>
+        <ul>
+            <li><i aria-hidden="true" data-icon="&#x51;"></i>Ucapkan "Selesai" untuk menutup asisten</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Tutup" untuk menutup jendela</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Kontak" untuk menampilkan kontak</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Cetak" untuk mencetak resume</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Karya" untuk menampilkan proyek</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Proyek satu" (atau dua, tiga, ...) untuk membuka proyek tertentu</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Berikutnya" atau "Bawah" untuk proyek selanjutnya</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Sebelumnya" atau "Atas" untuk proyek sebelumnya</li>
+            <li><i aria-hidden="true" data-icon="&#x5b;"></i>Ucapkan "Sampai jumpa" untuk berpamitan</li>
+        </ul>
+    </div>
+
+    <a href="#" class="r5 button_print btn_green">Cetak</a>
+
+    <div class="main">
+        <div class="content" id="konten">
+            <p class="desc" id="status-muat">Memuat data...</p>
+        </div>
+    </div>
+
+    <div class="footer clearfix">
+        <span id="footer-teks"></span>
+        <a href="https://github.com/lduo/resume" target="_blank" rel="noopener">Hei! Jika Anda suka, template ini tersedia gratis di GitHub</a>
+        <div class="footer_admin"><a href="admin.html">Masuk admin</a></div>
+    </div>
+
+    <!-- Profil lengkap & kontak -->
+    <div class="tip_avatar">
+        <a href="#" class="tip_close" aria-hidden="true" data-icon="&#x4d;"></a>
+        <div class="tip_avatar_con" id="tip-profil"></div>
+    </div>
+    <div class="tip_avatar_bg"></div>
+
+    <!-- Detail proyek -->
+    <div class="tip_product sd">
+        <a href="#" class="r5 tip_area_close" aria-hidden="true" data-icon="&#x4d;"></a>
+        <div id="tip_carousel" class="carousel slide" data-interval="false">
+            <div class="carousel-inner" id="proyek-isi"></div>
+            <a class="carousel-control left" href="#tip_carousel" data-slide="prev"><i aria-hidden="true" data-icon="&#x34;"></i></a>
+            <a class="carousel-control right" href="#tip_carousel" data-slide="next"><i aria-hidden="true" data-icon="&#x35;"></i></a>
+        </div>
+    </div>
+
+    <div class="bye"><span>Sampai jumpa</span></div>
+
+    <script src="js/jquery-2.1.1.min.js"></script>
+    <script src="js/jQuery.print.js"></script>
+    <script src="js/jquery.transit.min.js"></script>
+    <script src="js/carousel.min.js"></script>
+    <script src="js/annyang.min.js"></script>
+    <script src="js/pace.min.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/common.js"></script>
+</body>
+</html>

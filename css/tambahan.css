@@ -1,0 +1,18 @@
+/* Penyesuaian untuk versi dinamis (CMS) */
+.sa_start { animation: none; }
+.sa_start.aktif { animation: myloading 1s linear infinite; background-color: #e8f7ef; }
+.avatar b { width: auto; min-width: 36px; padding: 0 5px; white-space: nowrap; box-sizing: border-box; right: -24px; }
+.avatar .avatar_pic { background-size: cover; }
+.count:after { content: " \2013"; }
+.info_content.over .desc.curr { height: auto; margin-bottom: 20px; }
+.info_content ul li .btn_go { white-space: nowrap; }
+.info_content ul li h3 i, .info_content ul li h3 em { font-size: 12px; }
+.banner { background-repeat: no-repeat; background-attachment: fixed; background-position: 50% 0; background-size: cover; background-color: #444; }
+.banner .logo { width: 260px; height: 120px; margin: -60px 0 0 -130px; background-repeat: no-repeat; background-position: center; background-size: contain; color: #fff; text-align: center; line-height: 120px; font-size: 22px; }
+.tip_right a { color: #fff; }
+.tip_right p .wechat { background-size: contain; }
+.footer .footer_admin { margin-top: 8px; font-size: 11px; opacity: .6; }
+.footer .footer_admin a { float: none; }
+.galat { color: #d73e2a; line-height: 1.8; }
+@media only screen and (max-width: 799px) { .tip_avatar_con { background-position: center top; } }
+@media print { .footer, .button_print, .sound_area { display: none; } }
