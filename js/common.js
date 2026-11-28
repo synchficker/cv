@@ -7,7 +7,7 @@ $(function () {
 
     // Cetak
     $doc.on('click', '.button_print', function () {
-        $('.main').print({ addGlobalStyles: true, mediaPrint: true });
+        window.print();
     });
 
     // Profil & kontak

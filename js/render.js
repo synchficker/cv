@@ -39,6 +39,16 @@
     }
     function arr(x) { return Array.isArray(x) ? x : []; }
 
+    // Baris kontak yang hanya tampil saat dicetak (di layar, kontak dibuka lewat "Hubungi saya")
+    function kontakCetak(p) {
+        var baris = [];
+        if (p.email) baris.push(['e010', p.email]);
+        if (p.telepon) baris.push(['e00b', p.telepon]);
+        if (p.kontakLain) baris.push(['e066', p.kontakLain]);
+        arr(p.sosial).forEach(function (s) { if (s.label && urlAman(s.url)) baris.push(['35', s.label + ': ' + s.url]); });
+        return baris.map(function (b) { return el('p', { 'class': 'cetak-kontak' }, [ikon(b[0]), b[1]]); });
+    }
+
     function renderHeader(p) {
         var avatar = el('div', { 'class': 'avatar' }, [
             el('a', { href: '#', 'class': 'avatar_pic circle', style: bgUrl(p.avatar) ? 'background-image:' + bgUrl(p.avatar) : null },
@@ -47,8 +57,8 @@
         ]);
         var info = el('span', {}, [
             el('p', {}, [ikon('e01d'), p.lokasi || '']),
-            el('p', {}, [el('a', { href: '#', 'class': 'tel_me' }, [ikon('e00b'), 'Hubungi saya'])])
-        ]);
+            el('p', { 'class': 'hubungi' }, [el('a', { href: '#', 'class': 'tel_me' }, [ikon('e00b'), 'Hubungi saya'])])
+        ].concat(kontakCetak(p)));
         var base = el('div', { 'class': 'base' }, [
             el('p', { 'class': 'desc', teks: p.sapaan || '' }),
             el('h2', { teks: p.nama || '' }),
@@ -114,7 +124,8 @@
         }
         kanan.appendChild(el('h5', { teks: 'Keahlian saya' }));
         arr(d.keahlian).forEach(function (g, gi) {
-            kanan.appendChild(el('dl', { 'class': 'clearfix' + (gi ? ' mt20' : '') }, [
+            var blok = el('div', { 'class': 'grup-blok' });
+            blok.appendChild(el('dl', { 'class': 'clearfix' + (gi ? ' mt20' : '') }, [
                 el('dt', {}, [el('h6', {}, [ikon(g.ikon), g.kelompok || ''])]),
                 el('dd')
             ]));
@@ -122,8 +133,9 @@
                 var isi = Math.max(0, Math.min(13, Math.round((Number(it.nilai) || 0) / 100 * 13)));
                 var dd = el('dd');
                 for (var k = 0; k < 13; k++) dd.appendChild(el(k < isi ? 'b' : 'em'));
-                kanan.appendChild(el('dl', { 'class': 'clearfix' }, [el('dt', { teks: it.nama || '' }), dd]));
+                blok.appendChild(el('dl', { 'class': 'clearfix' }, [el('dt', { teks: it.nama || '' }), dd]));
             });
+            kanan.appendChild(blok);
         });
         return kanan;
     }
