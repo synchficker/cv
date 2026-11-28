@@ -1,0 +1,46 @@
+/* Gaya cetak: hasil cetak mengikuti tampilan publik (tata letak desktop dua kolom) pada kertas A4 */
+@page { size: A4 portrait; margin: 12mm; }
+
+* { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+html, body { background: #fff; width: auto; height: auto; overflow: visible; }
+body.of { overflow: visible; }
+
+/* Elemen interaktif tidak ikut dicetak */
+.sound_area, .sound_help, .button_print, .footer, .tip_avatar, .tip_avatar_bg, .tip_product, .bye,
+.btn_go, .pace, .base span p.hubungi, .avatar .avatar_pic em { display: none !important; }
+
+/* Paksa tata letak desktop (lebar kertas < 800px akan memicu tata letak ponsel) */
+.main { width: 100%; margin: 0; }
+.content { width: 100%; padding: 0; }
+/* Flex (bukan float) agar kolom bisa berlanjut ke halaman berikutnya */
+.header { display: flex; align-items: flex-start; gap: 26px; padding: 0 0 8px; }
+.header:after, .information:after { display: none; }
+.avatar { float: none; margin: 0; flex: 0 0 152px; }
+.base { float: none; flex: 1; width: auto; padding-top: 14px; }
+.base p, .base h2 { text-align: left; }
+.base span { position: static; display: block; width: auto; margin: 6px 0 0; right: auto; top: auto; }
+.base span p { text-align: left; padding-bottom: 4px; }
+.base span .cetak-kontak { display: block; color: #666; line-height: 18px; }
+.information { display: flex; align-items: flex-start; justify-content: space-between; }
+.info_left, .info_right { float: none; width: 48%; }
+.info_area h5 { padding: 22px 0 8px; margin-bottom: 12px; break-after: avoid; page-break-after: avoid; }
+
+/* Cerita & proyek: semua tampil terbuka (tanpa efek hover) */
+.info_content p { margin-bottom: 14px; height: auto; }
+.info_content ul li { margin-bottom: 8px; }
+.info_content ul li p { margin-bottom: 4px; }
+
+/* Linimasa, pendidikan, keahlian */
+.info_timeline dl { margin-bottom: 4px; }
+.info_timeline dl dt { width: calc(100% - 190px); }
+.info_timeline dl dd { width: 185px; }
+.info_timeline dl dd b, .info_timeline dl dd em { margin-right: 4px; }
+
+/* Jangan memotong satu butir di tengah halaman */
+.info_content p, .info_content ul li, .info_timeline ul li, .info_timeline dl, .header { break-inside: avoid; page-break-inside: avoid; }
+
+a, a:visited { color: inherit; }
+
+/* Satu grup keahlian (judul + butirnya) tidak dipotong antar halaman */
+.info_timeline .grup-blok { break-inside: avoid; page-break-inside: avoid; }
