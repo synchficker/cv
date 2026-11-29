@@ -32,6 +32,11 @@
       "pengalamanId": ""
     },
     {
+      "tahun": "2002",
+      "teks": "Setelah menyelesaikan Sekolah Menengah Tingkat Atas (SMA) di tahun 2000, Akademi Manajemen Informatika dan Komputer (AMIK) Bina Sarana Informatika (BSI) menjadi pilihan saya selanjutnya. Ketertarikan akan pemahaman komputer saat itu, membuat saya memilih Program Diploma Satu (D1) Manajemen Informatika. Berfokus pada perpaduan antara ilmu Manajemen Bisnis dan Teknologi Informasi, serta pemahaman teknis coding dan kebutuhan bisnis perusahaan. Akhirnya selama 2 tahun (2000 - 2002) saya menyelesaikan masa studi tersebut.",
+      "pengalamanId": ""
+    },
+    {
       "tahun": "2009",
       "teks": "Mendapat pekerjaan pertama. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
       "pengalamanId": "p5"
@@ -60,11 +65,6 @@
       "tahun": "2014",
       "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
       "pengalamanId": "p1"
-    },
-    {
-      "tahun": "2002",
-      "teks": "Setelah menyelesaikan Sekolah Menengah Tingkat Atas (SMA) di tahun 2000, Akademi Manajemen Informatika dan Komputer (AMIK) Bina Sarana Informatika (BSI) menjadi pilihan saya selanjutnya. Ketertarikan akan pemahaman komputer saat itu, membuat saya memilih Program Diploma Satu (D1) Manajemen Informatika. Berfokus pada perpaduan antara ilmu Manajemen Bisnis dan Teknologi Informasi, serta pemahaman teknis coding dan kebutuhan bisnis perusahaan. Akhirnya selama 2 tahun (2000 - 2002) saya menyelesaikan masa studi tersebut.",
-      "pengalamanId": ""
     },
     {
       "tahun": "2008",
