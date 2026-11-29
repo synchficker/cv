@@ -138,6 +138,37 @@
           "nilai": 85
         }
       ]
+    },
+    {
+      "id": "kmx1dqn6wm7c",
+      "kelompok": "Kemampuan Teknis",
+      "ikon": "e00d",
+      "item": [
+        {
+          "nama": "Copywriting & Content Writing",
+          "nilai": 84
+        },
+        {
+          "nama": "Produksi Visual & Desain Dasar",
+          "nilai": 72
+        },
+        {
+          "nama": "SEO, SEM & Algoritma",
+          "nilai": 65
+        },
+        {
+          "nama": "Pengoperasian CMS & Tools",
+          "nilai": 89
+        },
+        {
+          "nama": "Analis Trend",
+          "nilai": 50
+        },
+        {
+          "nama": "Briefcase Client",
+          "nilai": 50
+        }
+      ]
     }
   ],
   "proyek": [
