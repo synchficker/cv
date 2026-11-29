@@ -39,14 +39,13 @@
     }
     function arr(x) { return Array.isArray(x) ? x : []; }
 
-    // Baris kontak yang hanya tampil saat dicetak (di layar, kontak dibuka lewat "Hubungi saya")
+    // Kontak yang hanya tampil saat dicetak: email dan telepon dalam satu baris
+    // (di layar, kontak dibuka lewat "Hubungi saya")
     function kontakCetak(p) {
         var baris = [];
-        if (p.email) baris.push(['e010', p.email]);
-        if (p.telepon) baris.push(['e00b', p.telepon]);
-        if (p.kontakLain) baris.push(['e066', p.kontakLain]);
-        arr(p.sosial).forEach(function (s) { if (s.label && urlAman(s.url)) baris.push(['35', s.label + ': ' + s.url]); });
-        return baris.map(function (b) { return el('p', { 'class': 'cetak-kontak' }, [ikon(b[0]), b[1]]); });
+        if (p.email) baris.push(el('p', { 'class': 'cetak-kontak' }, [ikon('e010'), p.email]));
+        if (p.telepon) baris.push(el('p', { 'class': 'cetak-kontak' }, [ikon('e00b'), p.telepon]));
+        return baris.length ? [el('div', { 'class': 'cetak-baris' }, baris)] : [];
     }
 
     function renderHeader(p) {
