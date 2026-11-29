@@ -1,5 +1,7 @@
 /* Gaya cetak: hasil cetak mengikuti tampilan publik (tata letak desktop dua kolom) pada kertas A4 */
-@page { size: A4 portrait; margin: 12mm; }
+/* Margin kertas 0 = Chrome/Firefox tidak mencetak tanggal, judul halaman, alamat situs, dan nomor halaman.
+   Jarak tepi dibuat lewat padding pada .main (diulang di tiap halaman dengan box-decoration-break: clone). */
+@page { size: A4 portrait; margin: 0; }
 
 * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
@@ -11,7 +13,7 @@ body.of { overflow: visible; }
 .btn_go, .pace, .base span p.hubungi, .avatar .avatar_pic em { display: none !important; }
 
 /* Paksa tata letak desktop (lebar kertas < 800px akan memicu tata letak ponsel) */
-.main { width: 100%; margin: 0; }
+.main { width: 100%; margin: 0; padding: 12mm; box-sizing: border-box; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .content { width: 100%; padding: 0; }
 /* Flex (bukan float) agar kolom bisa berlanjut ke halaman berikutnya */
 .header { display: flex; align-items: flex-start; gap: 26px; padding: 0 0 8px; }
@@ -21,7 +23,8 @@ body.of { overflow: visible; }
 .base p, .base h2 { text-align: left; }
 .base span { position: static; display: block; width: auto; margin: 6px 0 0; right: auto; top: auto; }
 .base span p { text-align: left; padding-bottom: 4px; }
-.base span .cetak-kontak { display: block; color: #666; line-height: 18px; }
+.base span .cetak-baris { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.base span .cetak-kontak { display: block; color: #666; line-height: 18px; padding-bottom: 4px; text-align: left; }
 .information { display: flex; align-items: flex-start; justify-content: space-between; }
 .info_left, .info_right { float: none; width: 48%; }
 .info_area h5 { padding: 22px 0 8px; margin-bottom: 12px; break-after: avoid; page-break-after: avoid; }
