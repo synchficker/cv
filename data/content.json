@@ -39,7 +39,7 @@
     {
       "tahun": "2009",
       "teks": "Mendapat pekerjaan pertama. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": "p5"
+      "pengalamanId": ""
     },
     {
       "tahun": "2010",
@@ -75,33 +75,27 @@
   "pengalaman": [
     {
       "id": "p1",
-      "perusahaan": "Perusahaan Satu",
-      "posisi": "Nama jabatan",
-      "periode": "2010.1 - 2011.1"
+      "perusahaan": "PT. Indocater",
+      "posisi": "Service Helper",
+      "periode": "2003.5 - 2007.11"
     },
     {
       "id": "p2",
-      "perusahaan": "Perusahaan Dua",
-      "posisi": "Nama jabatan",
-      "periode": "2011.1 - 2012.1"
+      "perusahaan": "Saff.Net",
+      "posisi": "Operator",
+      "periode": "2009.10 - 2012.12"
     },
     {
       "id": "p3",
-      "perusahaan": "Perusahaan Tiga",
-      "posisi": "Nama jabatan",
-      "periode": "2012.1 - 2013.1"
+      "perusahaan": "Visionsaga",
+      "posisi": "Social Media Content",
+      "periode": "2013.3 - 2013.11"
     },
     {
       "id": "p4",
-      "perusahaan": "Perusahaan Empat",
-      "posisi": "Nama jabatan",
-      "periode": "2014.1 - 2015.1"
-    },
-    {
-      "id": "p5",
-      "perusahaan": "Perusahaan Lima",
-      "posisi": "Nama jabatan",
-      "periode": "2015.1 - 2016.1"
+      "perusahaan": "Rizki Lancar Sentosa",
+      "posisi": "Frontliner",
+      "periode": "2013.11 - Saat ini"
     }
   ],
   "keahlian": [
