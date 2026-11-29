@@ -37,39 +37,29 @@
       "pengalamanId": ""
     },
     {
-      "tahun": "2009",
-      "teks": "Mendapat pekerjaan pertama. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": ""
-    },
-    {
-      "tahun": "2010",
-      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": "p4"
-    },
-    {
-      "tahun": "2011",
-      "teks": "Sudah cukup lama belajar, jadi tahun ini saya beristirahat setahun.",
-      "pengalamanId": ""
-    },
-    {
-      "tahun": "2012",
-      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": "p3"
-    },
-    {
-      "tahun": "2013",
-      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": "p2"
-    },
-    {
-      "tahun": "2014",
-      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "tahun": "2003",
+      "teks": "Mendapat pekerjaan pertama. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan lima tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
       "pengalamanId": "p1"
     },
     {
       "tahun": "2008",
       "teks": "Kemudian pada tahun 2008 melanjutkan studi Strata Satu (S1) di Universitas Pamulang, Program Studi Teknik Informatika menjadi pilihan saya pada waktu itu. Berfokus pada Software Development Life Cycle (SDLC), Algoritma, Struktur Data, dan Manajemen Proyek Perangkat Lunak, sampai pada tahun 2012 menyelesaikan masa studi tersebut.",
       "pengalamanId": ""
+    },
+    {
+      "tahun": "2009",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan tiga setengah tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p2"
+    },
+    {
+      "tahun": "2013",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan delapan bulan, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p3"
+    },
+    {
+      "tahun": "2013",
+      "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
+      "pengalamanId": "p4"
     }
   ],
   "pengalaman": [
