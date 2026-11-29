@@ -39,7 +39,7 @@
     {
       "tahun": "2003",
       "teks": "Mendapat pekerjaan pertama. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan lima tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": "p1"
+      "pengalamanId": ""
     },
     {
       "tahun": "2008",
@@ -59,33 +59,21 @@
     {
       "tahun": "2013",
       "teks": "Mendapat pekerjaan berikutnya. Pekerjaannya melelahkan tetapi saya menyukainya. Saya bertahan satu tahun, lalu merasa perusahaan itu kurang cocok dan memilih keluar.",
-      "pengalamanId": "p4"
+      "pengalamanId": ""
     }
   ],
   "pengalaman": [
     {
-      "id": "p4",
-      "perusahaan": "Rizki Lancar Sentosa",
-      "posisi": "Frontliner",
-      "periode": "2013.11 - Saat ini"
+      "id": "p2",
+      "perusahaan": "Saff.Net",
+      "posisi": "Social Media & Digital",
+      "periode": "2009.10 - 2012.12"
     },
     {
       "id": "p3",
       "perusahaan": "Visionsaga",
-      "posisi": "Social Media Content",
+      "posisi": "Copywriting & Content Feeder",
       "periode": "2013.3 - 2013.11"
-    },
-    {
-      "id": "p2",
-      "perusahaan": "Saff.Net",
-      "posisi": "Operator",
-      "periode": "2009.10 - 2012.12"
-    },
-    {
-      "id": "p1",
-      "perusahaan": "PT. Indocater",
-      "posisi": "Service Helper",
-      "periode": "2003.5 - 2007.11"
     }
   ],
   "keahlian": [
