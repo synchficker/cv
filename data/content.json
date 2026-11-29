@@ -68,17 +68,6 @@
   ],
   "keahlian": [
     {
-      "id": "kmwy5jxj5vxk",
-      "kelompok": "AI",
-      "ikon": "e038",
-      "item": [
-        {
-          "nama": "Claude, ChatGPT, Gemini... etc",
-          "nilai": 85
-        }
-      ]
-    },
-    {
       "id": "kmx1dqn6wm7c",
       "kelompok": "Kemampuan Teknis",
       "ikon": "e00d",
@@ -106,6 +95,10 @@
         {
           "nama": "Briefcase Client",
           "nilai": 50
+        },
+        {
+          "nama": "AI Tools",
+          "nilai": 86
         }
       ]
     },
