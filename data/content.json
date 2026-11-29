@@ -64,16 +64,10 @@
   ],
   "pengalaman": [
     {
-      "id": "p1",
-      "perusahaan": "PT. Indocater",
-      "posisi": "Service Helper",
-      "periode": "2003.5 - 2007.11"
-    },
-    {
-      "id": "p2",
-      "perusahaan": "Saff.Net",
-      "posisi": "Operator",
-      "periode": "2009.10 - 2012.12"
+      "id": "p4",
+      "perusahaan": "Rizki Lancar Sentosa",
+      "posisi": "Frontliner",
+      "periode": "2013.11 - Saat ini"
     },
     {
       "id": "p3",
@@ -82,10 +76,16 @@
       "periode": "2013.3 - 2013.11"
     },
     {
-      "id": "p4",
-      "perusahaan": "Rizki Lancar Sentosa",
-      "posisi": "Frontliner",
-      "periode": "2013.11 - Saat ini"
+      "id": "p2",
+      "perusahaan": "Saff.Net",
+      "posisi": "Operator",
+      "periode": "2009.10 - 2012.12"
+    },
+    {
+      "id": "p1",
+      "perusahaan": "PT. Indocater",
+      "posisi": "Service Helper",
+      "periode": "2003.5 - 2007.11"
     }
   ],
   "keahlian": [
