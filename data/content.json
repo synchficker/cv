@@ -68,67 +68,6 @@
   ],
   "keahlian": [
     {
-      "id": "k1",
-      "kelompok": "Web",
-      "ikon": "e00d",
-      "item": [
-        {
-          "nama": "HTML5 & CSS3",
-          "nilai": 77
-        },
-        {
-          "nama": "JavaScript & jQuery",
-          "nilai": 38
-        },
-        {
-          "nama": "Bootstrap & Foundation",
-          "nilai": 77
-        },
-        {
-          "nama": "Less",
-          "nilai": 54
-        }
-      ]
-    },
-    {
-      "id": "k2",
-      "kelompok": "Ponsel & Tablet",
-      "ikon": "e00b",
-      "item": [
-        {
-          "nama": "PhoneGap",
-          "nilai": 69
-        },
-        {
-          "nama": "Jqmobi (App Framework)",
-          "nilai": 46
-        },
-        {
-          "nama": "Ionic (App Framework)",
-          "nilai": 31
-        }
-      ]
-    },
-    {
-      "id": "k3",
-      "kelompok": "Perangkat Desain",
-      "ikon": "e007",
-      "item": [
-        {
-          "nama": "Adobe Fireworks",
-          "nilai": 85
-        },
-        {
-          "nama": "Adobe Photoshop",
-          "nilai": 62
-        },
-        {
-          "nama": "Adobe Illustrator",
-          "nilai": 38
-        }
-      ]
-    },
-    {
       "id": "kmwy5jxj5vxk",
       "kelompok": "AI",
       "ikon": "e038",
@@ -166,6 +105,29 @@
         },
         {
           "nama": "Briefcase Client",
+          "nilai": 50
+        }
+      ]
+    },
+    {
+      "id": "kmx1e1mu9muy",
+      "kelompok": "Kemampuan Interpersonal",
+      "ikon": "e007",
+      "item": [
+        {
+          "nama": "Kreativitas & Orisinalitas",
+          "nilai": 76
+        },
+        {
+          "nama": "Empati & Pemahaman Klien/Audiens",
+          "nilai": 50
+        },
+        {
+          "nama": "Adaptabilitas (Keluwesan)",
+          "nilai": 50
+        },
+        {
+          "nama": "Berpikir Kritis & Analitis",
           "nilai": 50
         }
       ]
