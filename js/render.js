@@ -210,6 +210,19 @@
         });
         document.getElementById('footer-teks').textContent = s.footer || '';
 
+        // Favicon = foto profil saat ini (hanya dipasang bila gambarnya berhasil dimuat)
+        var foto = gambarAman(p.avatar);
+        if (foto) {
+            var im = new Image();
+            im.onload = function () {
+                ['icon', 'apple-touch-icon-precomposed'].forEach(function (rel) {
+                    var tag = document.querySelector('link[rel="' + rel + '"]');
+                    if (tag) { tag.setAttribute('href', foto); tag.removeAttribute('type'); }
+                });
+            };
+            im.src = foto;
+        }
+
         var konten = document.getElementById('konten');
         konten.textContent = '';
         konten.appendChild(renderHeader(p));

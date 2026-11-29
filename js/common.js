@@ -33,6 +33,45 @@ $(function () {
         });
     });
 
+    // Cetak: kecilkan otomatis agar seluruh resume muat dalam 1 halaman A4
+    var BATAS_PX = 1024;      // tinggi area konten A4 (297mm - 2 x 12mm padding) dalam px, dengan sedikit cadangan
+    var SKALA_MIN = 0.6;      // di bawah ini teks terlalu kecil; resume dibiarkan mengalir ke halaman berikutnya
+    function mulaiCetak() {
+        var body = document.body;
+        if (body.classList.contains('mode-cetak')) return;
+        body.classList.add('mode-cetak');
+        var main = document.querySelector('.main'), c = document.querySelector('.main .content');
+        if (!main || !c) return;
+        function pasang(s) {
+            c.style.transformOrigin = '0 0';
+            c.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+            c.style.width = s < 1 ? (100 / s) + '%' : '';
+        }
+        pasang(1);
+        if (c.getBoundingClientRect().height <= BATAS_PX) return;      // sudah muat tanpa dikecilkan
+        for (var s = 0.98; s >= SKALA_MIN - 0.001; s -= 0.02) {
+            pasang(s);
+            if (c.getBoundingClientRect().height <= BATAS_PX) {
+                main.style.height = '296mm';                           // transform tidak mengubah tinggi tata letak
+                main.style.overflow = 'hidden';
+                return;
+            }
+        }
+        pasang(1);                                                     // terlalu panjang: biarkan 2 halaman, ukuran normal
+    }
+    function selesaiCetak() {
+        document.body.classList.remove('mode-cetak');
+        var main = document.querySelector('.main'), c = document.querySelector('.main .content');
+        if (main) { main.style.height = ''; main.style.overflow = ''; }
+        if (c) { c.style.transform = ''; c.style.transformOrigin = ''; c.style.width = ''; }
+    }
+    window.addEventListener('beforeprint', mulaiCetak);
+    window.addEventListener('afterprint', selesaiCetak);
+    if (window.matchMedia) {
+        var mq = window.matchMedia('print');
+        if (mq.addEventListener) mq.addEventListener('change', function (e) { if (e.matches) mulaiCetak(); else selesaiCetak(); });
+    }
+
     // Linimasa: sorot cerita yang berkaitan dan sejajarkan dengan titik linimasa
     $doc.on('mouseenter', '.info_timeline ul.kerja li', function () {
         var id = $(this).attr('data-id');
