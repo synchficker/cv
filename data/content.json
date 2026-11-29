@@ -62,8 +62,13 @@
       "pengalamanId": "p1"
     },
     {
-      "tahun": "",
-      "teks": "Teks di atas hanya contoh. Setiap cerita bisa ditautkan ke satu titik pada linimasa di sebelah kanan.",
+      "tahun": "2002",
+      "teks": "Setelah menyelesaikan Sekolah Menengah Tingkat Atas (SMA) di tahun 2000, Akademi Manajemen Informatika dan Komputer (AMIK) Bina Sarana Informatika (BSI) menjadi pilihan saya selanjutnya. Ketertarikan akan pemahaman komputer saat itu, membuat saya memilih Program Diploma Satu (D1) Manajemen Informatika. Berfokus pada perpaduan antara ilmu Manajemen Bisnis dan Teknologi Informasi, serta pemahaman teknis coding dan kebutuhan bisnis perusahaan. Akhirnya selama 2 tahun (2000 - 2002) saya menyelesaikan masa studi tersebut.",
+      "pengalamanId": ""
+    },
+    {
+      "tahun": "2008",
+      "teks": "Kemudian pada tahun 2008 melanjutkan studi Strata Satu (S1) di Universitas Pamulang, Program Studi Teknik Informatika menjadi pilihan saya pada waktu itu. Berfokus pada Software Development Life Cycle (SDLC), Algoritma, Struktur Data, dan Manajemen Proyek Perangkat Lunak, sampai pada tahun 2012 menyelesaikan masa studi tersebut.",
       "pengalamanId": ""
     }
   ],
